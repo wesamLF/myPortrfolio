@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+
+@theme {
+  --color-primary: #FF7A18;
+  --color-dark: #0F172A;
+  --color-light: #F8FAFC;
+ 
+ --spacing-section-padding: 120px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
